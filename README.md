@@ -1,5 +1,5 @@
 
-### Welcome ! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"></h2>
+### Welcome ! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px">
 
     
 <a href="https://www.facebook.com/profile.php?id=100088607090807" rel="nofollow">
@@ -21,7 +21,8 @@
   <br>
 
 <br /> 
-Hi! I'm a mobile application developer.
+Hi! I'm a Flutter developer at Epineon.ai, based in Casablanca, Morocco.<br/>
+Portfolio: <a href="https://me.adez.dev"><b>me.adez.dev</b></a>
 
 <br/><br/>
 
