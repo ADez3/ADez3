@@ -35,6 +35,7 @@ Mobile engineer with 6 years of production Flutter experience. I build and maint
 ## Highlights
 
 - **[Daky AI](https://play.google.com/store/apps/details?id=dev.adez.daky_ar)**: an AI assistant I designed, built and shipped alone on Google Play in January 2023 and still maintain. It answers in Arabic, French and English, and runs a small on-device model when the network drops.
+- **[Sabeeli](https://play.google.com/store/apps/details?id=dev.adez.sabeeli)** (سبيلي, "my path"): a free companion for a Muslim's daily life on Google Play, with no ads, no account and no tracking. It calculates prayer times on the phone with 19 methods, includes the Madani mushaf in Hafs, Warsh and Qalun with tafsir and translations, guided adhkar, the Qibla and a Hijri calendar.
 - **Annajah** (preschool management): led an eight-phase migration of a production app with 95 BLoCs, backed by 565 automated tests, with no downtime.
 - **SportMA**: took over an unstable MVP built by others, restructured it and kept shipping features.
 - **[This portfolio](https://me.adez.dev)**: a Flutter web app that takes a production app apart on screen, with a simulated phone you can actually use.
